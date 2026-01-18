@@ -1,0 +1,80 @@
+/* =========== ABOUT ME SECTION =========== */
+/* Use this to style the about me image */
+.sidebar-my-image {
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    width: 140px;
+    height: 120px;
+}
+
+.side-about-me{
+    font-weight: bold;
+}
+
+.sidebar-title{
+    font-weight: bold;
+}
+
+.sidebar-my-name{
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* POSITION SOCIAL MEDIA ICONS */
+.sidebar-social-media{
+    padding: 5px;
+    text-align: center;
+}
+
+/* SOCIAL MEDIA ICONS */
+.sidebar-social-icon{
+      display: inline-block;
+      color: black;
+      padding: 10px;
+      margin: 10px;
+      background-color: palevioletred;
+      border: 3px solid darkslategray;
+}
+
+
+/* =========== CTS SECTION =========== */
+
+/* CTS Image Logo */
+.sidebar-cts-logo{
+    width: 100%;
+}
+
+/* CTS LINK */
+.sidebar-cts-link{
+    display: block;
+    color:mintcream;
+    background-color:palevioletred ;
+    padding: 20px;
+    border:5px solid darkslategray;
+    text-decoration: none;
+    text-align: center;
+}
+
+
+/* =========== TAGS SECTION =========== */
+
+.sidebar-tag {
+    display: inline-block;
+    padding: 12px;
+    margin: 3px;
+    color: snow;
+    background-color: palevioletred;
+    border:3px solid darkslategray;
+    font-weight: bold;
+
+}
+
+
+.sidebar-tag:hover {
+    color: darksalmon;
+    background-color: seashell;
+}
+
+
